@@ -2,6 +2,10 @@
 
 A Deseret Alphabet font representing characters in 8-bit font style.
 
+Produced under the auspices of the [Illinois Deseret Consortium](http://faculty.las.illinois.edu/rshosted/deseret.html).
+
+> Greek 'wood-cutter'
+
 ## Specimen
 
 ![](./img/Xylocopa-Regular.png)
@@ -98,4 +102,3 @@ The Deseret alphabet is encoded from U+10400–U+1044F in Unicode.  This font su
 ## License
 
 ⓒ 2023 N. E. Davis for Illinois Deseret Consortium.  Made available under the SIL Open Font License 1.1.  “IDC Xylocopa” is a reserved font name under this license, but “Xylocopa” is not reserved.
-
